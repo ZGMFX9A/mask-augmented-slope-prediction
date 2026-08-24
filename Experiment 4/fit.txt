@@ -1,0 +1,19 @@
+# ---- RF ----
+python 4_rf_7.py randomforest_maskaug_7feat/randomforest_maskaug_model.joblib utso_7feat/scaler.joblib 6
+python 4_rf_4.py utso_7feat/optimized_rf_model.joblib utso_7feat/scaler.joblib utso_7feat/selected_indices_rf.npy
+
+# ---- GB ----
+python 4_gb_7.py gradientboosting_maskaug_7feat/gradientboosting_maskaug_model.joblib utso_7feat/scaler.joblib
+python 4_gb_4.py utso_7feat/optimized_gb_model.joblib utso_7feat/scaler.joblib utso_7feat/selected_indices_gb.npy
+
+# ---- XGB ----
+python 4_xgb_7.py xgboost_maskaug_7feat/xgboost_maskaug_model.joblib utso_7feat/scaler.joblib
+python 4_xgb_4.py utso_7feat/optimized_xgb_model.joblib utso_7feat/scaler.joblib utso_7feat/selected_indices_xgb.npy
+
+# ---- LGB ----
+python 4_lgb_7.py lightgbm_maskaug_7feat/lightgbm_maskaug_model.joblib utso_7feat/scaler.joblib
+python 4_lgb_4.py utso_7feat/optimized_lgb_model.joblib utso_7feat/scaler.joblib utso_7feat/selected_indices_lgb.npy
+
+# ---- CB ----
+python 4_cb_7.py catboost_maskaug_7feat/catboost_maskaug_model.joblib utso_7feat/scaler.joblib
+python 4_cb_4.py utso_7feat/optimized_cb_model.joblib utso_7feat/scaler.joblib utso_7feat/selected_indices_cb.npy

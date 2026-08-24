@@ -1,0 +1,9 @@
+sklearn 1.8.0
+numpy 2.3.5
+joblib 1.5.2
+xgboost 3.2.0
+lightgbm 4.6.0
+catboost 1.2.8
+emlearn 0.23.2
+m2cgen 0.10.0
+torch 2.8.0+cu129
