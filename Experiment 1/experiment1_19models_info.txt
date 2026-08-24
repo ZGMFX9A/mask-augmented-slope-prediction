@@ -1,0 +1,280 @@
+============================================================
+模型: Linear Regression (Category: Traditional ML)
+特征数: 7（删除 'split' 与 'Reinforcement Type'）; 划分: 5400/1800/1800; SEED=42
+预处理: StandardScaler(仅训练集 fit)
+模型超参: LinearRegression()（sklearn 默认）
+软件版本: sklearn=1.8.0, numpy=2.3.5, pandas=2.3.3
+============================================================
+============================================================
+模型: Decision Tree (Category: Traditional ML)
+特征数: 7（删除 'split' 与 'Reinforcement Type'）; 划分: 5400/1800/1800; SEED=42
+预处理: StandardScaler(仅训练集 fit)
+模型超参: {'max_depth': None, 'min_samples_leaf': 1, 'random_state': 42}（固定超参，未做调优）
+软件版本: sklearn=1.8.0, numpy=2.3.5, pandas=2.3.3
+============================================================
+============================================================
+模型: KNN (Category: Traditional ML)
+特征数: 7（删除 'split' 与 'Reinforcement Type'）; 划分: 5400/1800/1800; SEED=42
+预处理: StandardScaler(仅训练集 fit)
+模型超参: {'n_neighbors': 5, 'weights': 'uniform', 'n_jobs': -1}（固定超参，未做调优）
+Params 说明: KNN 无可学习参数，记 N/A
+软件版本: sklearn=1.8.0, numpy=2.3.5, pandas=2.3.3
+============================================================
+============================================================
+模型: SVR (Category: Traditional ML)
+特征数: 7（删除 'split' 与 'Reinforcement Type'）; 划分: 5400/1800/1800; SEED=42
+预处理: StandardScaler(仅训练集 fit)
+模型超参: {'kernel': 'rbf', 'C': 1.0, 'epsilon': 0.1, 'gamma': 'scale'}（固定超参，未做调优）
+Params 说明: SVR = 支持向量数量
+软件版本: sklearn=1.8.0, numpy=2.3.5, pandas=2.3.3
+============================================================
+============================================================
+模型: Polynomial (Category: Traditional ML)
+特征数: 7（删除 'split' 与 'Reinforcement Type'）; 划分: 5400/1800/1800; SEED=42
+预处理: StandardScaler(仅训练集 fit)
+模型超参: {'degree': 4, 'include_bias': False}（固定超参，未做调优）; 无正则化
+Params 说明: Polynomial = 多项式系数 + 截距 = 36
+软件版本: sklearn=1.8.0, numpy=2.3.5, pandas=2.3.3
+============================================================
+============================================================
+模型: GPR (Category: Traditional ML)
+特征数: 7（删除 'split' 与 'Reinforcement Type'）; 划分: 5400/1800/1800; SEED=42
+预处理: StandardScaler(仅训练集 fit)
+模型超参: {'kernel': 'RBF()', 'alpha': 1e-10}（固定超参，未做调优）
+Params 说明: GPR 无显式可计参数（核超参数由优化自动学习），记 N/A
+随机性说明: GPR 为确定性模型（无 random_state 参数，n_restarts_optimizer=0），单次运行
+软件版本: sklearn=1.8.0, numpy=2.3.5, pandas=2.3.3
+============================================================
+============================================================
+模型: Random Forest (Category: Tree Ensemble)
+特征数: 7（删除 'split' 与 'Reinforcement Type'）; 划分: 5400/1800/1800; SEED=42
+预处理: StandardScaler(仅训练集 fit)
+模型超参: {'n_estimators': 100, 'max_depth': None, 'min_samples_split': 2, 'random_state': 42, 'n_jobs': -1}（固定超参，未做调优）
+Params 说明: Random Forest = 全部 100 棵树的决策节点数之和
+软件版本: sklearn=1.8.0, numpy=2.3.5, pandas=2.3.3
+============================================================
+============================================================
+模型: Gradient Boosting (Category: Tree Ensemble)
+特征数: 7（删除 'split' 与 'Reinforcement Type'）; 划分: 5400/1800/1800; SEED=42
+预处理: StandardScaler(仅训练集 fit)
+模型超参: {'n_estimators': 100, 'learning_rate': 0.05, 'max_depth': 6, 'random_state': 42, 'subsample': 1.0, 'min_samples_split': 2, 'min_samples_leaf': 1, 'max_features': None}（固定超参，未做调优; 无早停; subsample/min_samples_split/min_samples_leaf/max_features 为 sklearn 默认）
+Params 说明: Gradient Boosting = 全部 100 棵树的决策节点数之和
+软件版本: sklearn=1.8.0, numpy=2.3.5, pandas=2.3.3
+============================================================
+============================================================
+模型: XGBoost (Category: Tree Ensemble)
+特征数: 7（删除 'split' 与 'Reinforcement Type'）; 划分: 5400/1800/1800; SEED=42
+预处理: StandardScaler(仅训练集 fit)
+模型超参: {'n_estimators': 100, 'learning_rate': 0.05, 'max_depth': 6, 'random_state': 42, 'verbosity': 0}（固定超参，未做调优）
+Params 说明: XGBoost = 全部 100 棵树的决策节点数之和
+软件版本: sklearn=1.8.0, xgboost=3.2.0, numpy=2.3.5, pandas=2.3.3
+============================================================
+============================================================
+模型: LightGBM (Category: Tree Ensemble)
+特征数: 7（删除 'split' 与 'Reinforcement Type'）; 划分: 5400/1800/1800; SEED=42
+预处理: StandardScaler(仅训练集 fit)
+模型超参: {'n_estimators': 100, 'num_leaves': 31, 'learning_rate': 0.05, 'max_depth': 6, 'random_state': 42, 'verbosity': -1, 'force_col_wise': True}（固定超参，未做调优; max_depth 统一为 6; 无早停; force_col_wise=True）
+Params 说明: LightGBM = 全部 100 棵树的决策节点数之和
+软件版本: sklearn=1.8.0, lightgbm=4.6.0, numpy=2.3.5, pandas=2.3.3
+============================================================
+============================================================
+模型: CatBoost (Category: Tree Ensemble)
+特征数: 7（删除 'split' 与 'Reinforcement Type'）; 划分: 5400/1800/1800; SEED=42
+预处理: StandardScaler(仅训练集 fit)
+模型超参: {'iterations': 100, 'learning_rate': 0.05, 'depth': 6, 'random_seed': 42, 'verbose': 0, 'allow_writing_files': False}（固定超参，未做调优; depth 统一为 6; 无早停）
+Params 说明: CatBoost 使用 oblivious 对称树, 决策节点 = tree_count_ × (2^6 - 1)
+软件版本: sklearn=1.8.0, numpy=2.3.5, pandas=2.3.3
+============================================================
+============================================================
+模型: MLP (Category: Neural Network)
+特征数: 7（删除 'split' 与 'Reinforcement Type'）; 划分: 5400/1800/1800; SEED=42
+预处理: StandardScaler(仅训练集 fit)
+模型超参: {'hidden_layer_sizes': (64, 32), 'activation': 'relu', 'solver': 'adam', 'max_iter': 500, 'early_stopping': True, 'validation_fraction': 0.1}（固定超参，未做调优）
+随机性处理: 3 次独立运行, random_state=[42, 142, 242]; R² 列报告均值±std
+Params 说明: MLP = sum(coefs_) + sum(intercepts_) = 7×64+64×32+32×1+偏置 = 2625
+软件版本: sklearn=1.8.0, numpy=2.3.5, pandas=2.3.3
+============================================================
+============================================================
+模型: CNN (Category: Neural Network)
+特征数: 7（删除 'split' 与 'Reinforcement Type'）; 划分: 5400/1800/1800; SEED=42
+预处理: StandardScaler(仅训练集 fit)
+架构: Conv1d(1→64→32, k=3, p=1) + AdaptiveAvgPool1d + FC(32,1)
+训练超参: lr=0.001, adam, MSE, epochs=200, batch_size=128, patience=20
+随机性处理: 3 次独立运行, seed=[42, 142, 242]; R² 列报告均值±std
+Params: 6465
+软件版本: sklearn=1.8.0, torch=2.8.0+cu129, numpy=2.4.4
+============================================================
+============================================================
+模型: LSTM (Category: Neural Network)
+特征数: 7（删除 'split' 与 'Reinforcement Type'）; 划分: 5400/1800/1800; SEED=42
+预处理: StandardScaler(仅训练集 fit)
+架构: LSTM(hidden=64, num_layers=2, dropout=0.2, batch_first=True) + FC(64,1)
+输入: unsqueeze(1) → (batch, seq_len=1, features=7)
+训练超参: lr=0.001, adam, MSE, epochs=300, batch_size=128, patience=30
+随机性处理: 3 次独立运行, seed=[42, 142, 242]; R² 列报告均值±std
+Params: 52033
+软件版本: sklearn=1.8.0, torch=2.8.0+cu129, numpy=2.4.4
+============================================================
+
+============================================================
+模型: Transformer (Category: Neural Network)
+特征数: 7（删除 'split' 与 'Reinforcement Type'）; 划分: 5400/1800/1800; SEED=42
+预处理: StandardScaler(仅训练集 fit)
+架构: input_proj(1→64) + PosEnc + TransformerEncoder(d_model=64, nhead=4, num_layers=3, dim_feedforward=128, dropout=0.1) + LayerNorm + AvgPool + FC(64,1)
+输入: (batch, seq_len=7) → unsqueeze(-1), 7 个 token 各自投影
+训练超参: lr=0.0001, adam, weight_decay=0.0001, MSE, epochs=200, batch_size=64, patience=20
+随机性处理: 3 次独立运行, seed=[42, 142, 242]; R² 列报告均值±std
+Params: 100737
+软件版本: sklearn=1.8.0, torch=2.8.0+cu129, numpy=2.4.4
+============================================================
+============================================================
+模型: Liquid NN (Category: Neural Network) - **已跳过**
+原因: ncps 库导入失败: No module named 'ncps' | liquid-neural-network 同样不可用
+替代方案: 已尝试 ncps 和 liquid-neural-network, 均不可用
+============================================================
+============================================================
+模型: Liquid NN (Category: Neural Network) - **已跳过**
+原因: ncps 库导入失败: No module named 'ncps' | liquid-neural-network 同样不可用
+替代方案: 已尝试 ncps 和 liquid-neural-network, 均不可用
+============================================================
+============================================================
+模型: Liquid NN (Category: Neural Network)
+特征数: 7（删除 'split' 与 'Reinforcement Type'）; 划分: 5400/1800/1800; SEED=42
+预处理: StandardScaler(仅训练集 fit)
+架构: LTCCell(input=7, hidden=64) + odeint(solver=dopri5) + Linear(64,1)
+输入: reshape → (batch, seq_len=1, input_dim=7)
+训练超参: lr=0.001, adam, MSE, epochs=100, batch_size=32, patience=10
+随机性处理: 3 次独立运行, seed=[42, 142, 242]; R² 列报告均值±std
+Params: 9409
+软件版本: sklearn=1.8.0, torch=2.8.0+cu129, numpy=2.4.4
+============================================================
+============================================================
+模型: TabPFN (Category: Tabular-specific)
+特征数: 7（删除 'split' 与 'Reinforcement Type'）; 划分: 5400/1800/1800; SEED=42
+预处理: StandardScaler(仅训练集 fit)
+模型: FinetunedTabPFNRegressor (tabpfn 2.5), epochs=100
+随机性处理: 3 次独立运行, seed=[42, 142, 242]; R² 列报告均值±std
+软件版本: sklearn=1.8.0, tabpfn 2.5, numpy=2.4.4
+============================================================
+============================================================
+模型: TabSSM (Category: Tabular-specific)
+特征数: 7（删除 'split' 与 'Reinforcement Type'）; 划分: 5400/1800/1800; SEED=42
+预处理: StandardScaler(仅训练集 fit)
+架构: Linear(1→64) + 2×SimpleSSM (LSTM 备选)(d_model=64, d_state=64) + LayerNorm + AvgPool + FC(64,1)
+输入: reshape → (batch, seq_len=7, channels=1)
+训练超参: lr=0.001, adam, MSE, epochs=200, batch_size=128, patience=20
+随机性处理: 3 次独立运行, seed=[42, 142, 242]; R² 列报告均值±std
+Params: 66881
+软件版本: sklearn=1.8.0, torch=2.8.0+cu129, numpy=2.4.4
+============================================================
+============================================================
+模型: TabRetNet (Category: Tabular-specific)
+特征数: 7（删除 'split' 与 'Reinforcement Type'）; 划分: 5400/1800/1800; SEED=42
+预处理: StandardScaler(仅训练集 fit)
+架构: Linear(1→64) + 2×RetentionLayer(64) + LayerNorm + AvgPool + FC(64,1)
+输入: (batch, 7) → model 内部 unsqueeze(-1)
+训练超参: lr=0.001, adam, MSE, epochs=200, batch_size=128, patience=20
+随机性处理: 3 次独立运行, seed=[42, 142, 242]; R² 列报告均值±std
+Params: 25283
+软件版本: sklearn=1.8.0, torch=2.8.0+cu129, numpy=2.4.4
+============================================================
+============================================================
+模型: LSTM (Category: Neural Network)
+特征数: 7（删除 'split' 与 'Reinforcement Type'）; 划分: 5400/1800/1800; SEED=42
+预处理: StandardScaler(仅训练集 fit)
+架构: LSTM(hidden=64, num_layers=1, dropout=0.2, batch_first=True) + FC(64,1)
+输入: unsqueeze(1) → (batch, seq_len=1, features=7)
+训练超参: lr=0.001, adam, MSE, ReduceLROnPlateau(factor=0.5,patience=5), epochs=400, batch_size=32, patience=25
+随机性处理: 3 次独立运行, seed=[42, 142, 242]; R² 列报告均值±std
+Params: 18753
+软件版本: sklearn=1.8.0, torch=2.8.0+cu129, numpy=2.4.4
+============================================================
+============================================================
+模型: TabSSM (Category: Tabular-specific)
+特征数: 7（删除 'split' 与 'Reinforcement Type'）; 划分: 5400/1800/1800; SEED=42
+预处理: StandardScaler(仅训练集 fit)
+架构: input_proj(1→64) + 2×SimpleSSM (LSTM)(d_model=64, d_state=16) + LayerNorm + AvgPool + FC(64,1)
+输入: reshape → (batch, seq_len=7, 1), 7 个 token 各自投影
+训练超参: lr=0.001, adam, MSE, epochs=100, batch_size=64, patience=10
+随机性处理: 3 次独立运行, seed=[42, 142, 242]; R² 列报告均值±std
+Params: 66881
+软件版本: sklearn=1.8.0, torch=2.8.0+cu129, numpy=2.4.4
+============================================================
+============================================================
+模型: TabRetNet (Category: Tabular-specific)
+特征数: 7（删除 'split' 与 'Reinforcement Type'）; 划分: 5400/1800/1800; SEED=42
+预处理: StandardScaler(仅训练集 fit)
+架构: input_proj(1→128) + 3×RetentionLayer(128) + Dropout(0.2) + LayerNorm + AvgPool + FC(128,1)
+输入: (batch, seq_len=7) → model 内部 unsqueeze(-1), 7 个 token 各自投影
+训练超参: lr=0.0005, adam, weight_decay=1e-05, MSE, epochs=300, batch_size=32, patience=30
+随机性处理: 3 次独立运行, seed=[42, 142, 242]; R² 列报告均值±std
+Params: 149252
+软件版本: sklearn=1.8.0, torch=2.8.0+cu129, numpy=2.4.4
+============================================================
+============================================================
+模型: TabRetNet (Category: Tabular-specific)
+特征数: 7（删除 'split' 与 'Reinforcement Type'）; 划分: 5400/1800/1800; SEED=42
+预处理: StandardScaler(仅训练集 fit)
+架构: input_proj(1→128) + 3×RetentionLayer(128) + Dropout(0.2) + LayerNorm + AvgPool + FC(128,1)
+输入: (batch, seq_len=7) → model 内部 unsqueeze(-1), 7 个 token 各自投影
+训练超参: lr=0.0005, adam, weight_decay=1e-05, MSE, epochs=300, batch_size=32, patience=30
+验证: 独立 val 集(1800), 训练集全部 5400 样本（与原版一致）
+随机性处理: 3 次独立运行, seed=[42, 142, 242]; R² 列报告均值±std
+Params: 149252
+软件版本: sklearn=1.8.0, torch=2.8.0+cu129, numpy=2.4.4
+============================================================
+============================================================
+模型: TabRetNet (Category: Tabular-specific)
+特征数: 7（删除 'split' 与 'Reinforcement Type'）; 划分: 5400/1800/1800; SEED=42
+预处理: StandardScaler(仅训练集 fit)
+架构: input_proj(1→128) + 3×RetentionLayer(128) + Dropout(0.2) + LayerNorm + AvgPool + FC(128,1)
+输入: (batch, seq_len=7) → model 内部 unsqueeze(-1), 7 个 token 各自投影
+训练超参: lr=0.0005, adam, weight_decay=1e-05, MSE, epochs=300, batch_size=32, patience=30
+验证: 与其他 NN 模型统一——训练集切 10% 做早停验证
+随机性处理: 3 次独立运行, seed=[42, 142, 242]; R² 列报告均值±std
+Params: 149252
+软件版本: sklearn=1.8.0, torch=2.8.0+cu129, numpy=2.4.4
+============================================================
+============================================================
+模型: Polynomial (Category: Traditional ML)
+特征数: 7（删除 'split' 与 'Reinforcement Type'）; 划分: 5400/1800/1800; SEED=42
+预处理: StandardScaler(仅训练集 fit)
+模型超参: {'degree': 2, 'include_bias': False}（固定超参，未做调优）; 无正则化
+Params 说明: Polynomial = 多项式系数 + 截距 = 36
+软件版本: sklearn=1.8.0, numpy=2.4.4, pandas=3.0.2
+============================================================
+============================================================
+模型: Polynomial (Category: Traditional ML)
+特征数: 7（删除 'split' 与 'Reinforcement Type'）; 划分: 5400/1800/1800; SEED=42
+预处理: StandardScaler(仅训练集 fit)
+模型超参: {'degree': 2, 'include_bias': False}（固定超参，未做调优）; 无正则化
+Params 说明: Polynomial = 多项式系数 + 截距 = 36
+软件版本: sklearn=1.8.0, numpy=2.3.5, pandas=2.3.3
+============================================================
+============================================================
+模型: LSTM (Category: Neural Network)
+特征数: 7（删除 'split' 与 'Reinforcement Type'）; 划分: 5400/1800/1800; SEED=42
+预处理: StandardScaler(仅训练集 fit)
+架构: LSTM(hidden=64, num_layers=2, dropout=0.2, batch_first=True) + FC(64,1)
+输入: unsqueeze(1) → (batch, seq_len=1, features=7)
+训练超参: lr=0.001, adam, MSE, ReduceLROnPlateau(factor=0.5,patience=5), epochs=300, batch_size=128, patience=30
+随机性处理: 3 次独立运行, seed=[42, 142, 242]; R² 列报告均值±std
+Params: 52033
+软件版本: sklearn=1.8.0, torch=2.8.0+cu129, numpy=2.4.4
+============================================================
+============================================================
+模型: Polynomial (Category: Traditional ML)
+特征数: 7（删除 'split' 与 'Reinforcement Type'）; 划分: 5400/1800/1800; SEED=42
+预处理: StandardScaler(仅训练集 fit)
+模型超参: {'degree': 2, 'include_bias': False}（固定超参，未做调优）; 无正则化
+Params 说明: Polynomial = 多项式系数 + 截距 = 36
+软件版本: sklearn=1.8.0, numpy=2.4.4, pandas=3.0.2
+============================================================
+============================================================
+模型: Polynomial (Category: Traditional ML)
+特征数: 7（删除 'split' 与 'Reinforcement Type'）; 划分: 5400/1800/1800; SEED=42
+预处理: StandardScaler(仅训练集 fit)
+模型超参: {'degree': 4, 'include_bias': False}（固定超参，未做调优）; 无正则化
+Params 说明: Polynomial = 多项式系数 + 截距 = 36
+软件版本: sklearn=1.8.0, numpy=2.4.4, pandas=3.0.2
+============================================================
